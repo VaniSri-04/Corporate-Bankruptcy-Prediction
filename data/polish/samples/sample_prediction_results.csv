@@ -1,0 +1,4 @@
+sample_id,bankruptcy_probability,predicted_class,risk_status
+SAMPLE_01,0.08982914,0,Lower Predicted Risk
+SAMPLE_02,0.14577807,1,Potential Bankruptcy Risk
+SAMPLE_03,0.28828797,1,Potential Bankruptcy Risk
